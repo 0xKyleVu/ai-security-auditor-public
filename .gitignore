@@ -1,0 +1,25 @@
+__pycache__/
+
+.DS_Store
+**/.DS_Store
+
+.env
+
+reports/website/node_modules
+
+# Generated audit exports / reports (do not publish)
+audit_data_export.json
+dummy_audit_data_export.json
+dashboard_data.json
+enhanced_audit_report*.html
+
+reports/*/audit_data_export.json
+reports/*/enhanced_audit_report*.html
+reports/*/risk_*.html
+
+# (Optional) exclude local reports directory except website source
+reports/*/risk_map_report.html
+
+# Private backups (keep locally, do not publish)
+private_backup/
+original_unredacted/
